@@ -7,7 +7,9 @@ Ecossistema completo de saúde e fitness composto por aplicação Web para admin
 > **Nota:** O código-fonte deste projeto é proprietário e mantido de forma privada. Esta página serve como vitrine técnica, demonstração de arquitetura e usabilidade.
 
 *   🌐 **Acesse a aplicação rodando:** [Clique aqui para acessar o Deploy Ativo](https://projetos.techcarlos.com.br/fitgym)
-*   🎥 **Vídeo de Demonstração (Walkthrough):** [Assista ao funcionamento na prática](https://github.com/techcarlosandre/portfolio-carlos/raw/main/public/fitgym/fitgym-app_opt.mp4)
+*   🎥 **Vídeo de Demonstração (Walkthrough):**
+    
+    <video src="https://github.com/techcarlosandre/fitgym-demo/raw/main/public/fitgym-app.webm" width="100%" controls></video>
 
 ---
 
